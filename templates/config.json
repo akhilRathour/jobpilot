@@ -1,0 +1,50 @@
+{
+  "mode": "supervised",
+  "threshold": 80,
+  "daily_limit": 10,
+  "interval": 3,
+  "remote_only": true,
+  "require_india": true,
+  "paused": false,
+  "stopped": false,
+  "keywords": [
+    "machine learning",
+    "AI engineer",
+    "Python",
+    "computer vision",
+    "AI intern"
+  ],
+  "boards": {
+    "greenhouse": [
+      "canonical",
+      "elastic"
+    ],
+    "lever": [
+      "ciandt"
+    ],
+    "ashby": [
+      "mercor"
+    ]
+  },
+  "feeds": [
+    "himalayas",
+    "remoteok",
+    "remotive",
+    "arbeitnow"
+  ],
+  "pages": 2,
+  "weights": {
+    "role": 30,
+    "skills": 30,
+    "project": 15,
+    "experience": 15,
+    "education": 10
+  },
+  "fill": [],
+  "runtime": "off",
+  "model": "qwen3:1.7b",
+  "embeddings": true,
+  "letter": true,
+  "max_pages": 1,
+  "mail": []
+}
